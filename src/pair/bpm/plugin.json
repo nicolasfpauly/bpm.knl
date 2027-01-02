@@ -1,1 +1,2 @@
-{"name":"bpm","kind":"feature","symbol":"FEATURE_bpm","sources":["bpm.c"],"loadable":true,"author":"nfpafk","version":"0.2.0","claims":["key:tempo:blue-push"]}
+{
+  "cflags": ["-Os"],"name":"bpm","kind":"feature","symbol":"FEATURE_bpm","sources":["bpm.c"],"loadable":true,"author":"nfpafk","version":"0.2.0","claims":["key:tempo:blue-push"]}

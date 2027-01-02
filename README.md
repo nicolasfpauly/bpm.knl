@@ -1,8 +1,15 @@
 # Tempo Listen
 
+## Beta 35 review
+
+Original OP-1 · HK 3.4 beta 35 · Blackfin GCC 7.3.0. Local SDK checks only. Hardware testing pending.
+
+- [bpm.knl](dist/bpm.knl?raw=true) · 6,826 bytes of RAM
+
+
 Estimate the tempo of a live input.
 
-0.2.0 · HK 3.4 beta 27 · experimental · OP-1 original
+0.2.0 · HK 3.4 beta 35 · experimental · OP-1 original
 
 [Download bpm.knl](dist/bpm.knl?raw=true)
 
